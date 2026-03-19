@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Stop Changing Numbers</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        #dice {
+            font-size: 400px;
+            margin-top: 20px;
+        }
+
+        #dice.hover {
+            cursor: pointer
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Click on the number....</h1>
+    <div id="number" onclick="stopstart()"></div>
+    <script>
+        var number;
+        var numbers = ["&#9856", "&#9857", "&#9858", "&#9859", "&#9860", "&#9861"]
+        var stopped = true;
+        var t
+        function change() {
+            var random = Math.floor(Math.random() * 6);
+            number.innerHTML = numbers[random];
+        }
+        function stopstart() {
+            if (stopped) {
+                stopped = false;
+                t = setInterval(change, 100);
+            } else {
+                stopped = true;
+                clearInterval(t);
+            }
+        }
+        
+            if (number % 2 == 0) {
+                       document.write(number + " is an even number");
+                    }
+                else {
+                        document.write(number + " is an odd number");  
+                    } 
+                 if (num = even) {
+                 Startchanging() 
+
+                if (num = odd) {
+                Stopchanging()
+                }
+            }
+        
+        window.onload = function () {
+            number = document.getElementById
+                ("number");
+            stopstart();
+        }
+    </script>
+</body>
+
+</html>
